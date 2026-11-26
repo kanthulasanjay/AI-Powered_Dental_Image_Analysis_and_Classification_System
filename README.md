@@ -1,4 +1,4 @@
-# Dental Image Classification using Advanced Deep Learning Models
+# AI-Powered Dental Image Analysis and Classification System
 
 This project focuses on classifying dental images using advanced Deep Learning and CNN models. The main objective of this project is to identify dental conditions accurately with the help of Artificial Intelligence techniques.
 
@@ -92,8 +92,6 @@ AI-based healthcare systems
 Dental diagnosis support systems
 
 # ▶️ How to Run the Project
-# Clone the Repository
-git clone https://github.com/kanthulasanjay/Dental_Image_Classification_using_Advanced_Deep_Learning_Models.git
 
 # Move to Project Folder
 cd Dental_Image_Classification
